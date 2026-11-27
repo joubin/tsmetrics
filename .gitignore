@@ -2,3 +2,5 @@ node_modules
 *.vim
 .env*
 tsmetrics
+.DS_Store
+*.backup
